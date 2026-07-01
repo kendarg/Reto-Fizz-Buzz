@@ -14,6 +14,6 @@ for(let i=1;i<max;i++){
 
     }
     else{
-        console.log(i)
+        console.log(i);
     }
 }

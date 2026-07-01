@@ -12,6 +12,10 @@ Este proyecto fue desarrollado para mejorar mi logica de programacion.
 ## 📚 Funcionalidades
 -  Lectura de numeros para encontrar si es o no divicible entre 5 o 3.
 -  Ademas se hace de dos formas con uso de if y de switch.
+- Tabla del 7
+- Par o impar
+- Promedios
+- Minimos y Maximos
 
 ---
 ## 📖 Ejemplo de funcion
